@@ -1,18 +1,20 @@
 # Shima Rezai
 
-### Machine Learning · NLP & LLMs · Computational Modelling
+### Computational Cognitive Science · Computational Neuroscience · NLP & Machine Learning
 
-I am a computer engineer and machine learning researcher with an M.Sc. in Computer Engineering (Algorithms & Computation) from Sharif University of Technology. I also hold a B.Sc. in Computer Engineering from Yazd University, where I graduated first in my cohort.
+I am a computer engineer with an M.Sc. in Computer Engineering (Algorithms & Computation) from Sharif University of Technology and a B.Sc. in Computer Engineering from Yazd University, where I graduated first in my cohort. My research experience includes machine learning, natural language processing, and computational approaches to language and mental-health-related questions.
 
-My background spans machine learning, deep learning, natural language processing, and large language models. Through academic research and applied projects, I have worked on language understanding, LLM-based systems, information retrieval, user feedback analysis, and computational modeling of cognitive patterns associated with mental health.
+My work has involved language understanding, LLM-based systems, information retrieval, large-scale user-feedback analysis, and computational modeling of thought patterns. I am interested in using quantitative and computational methods to study how language relates to cognition, mental health, and brain function.
 
-I am particularly interested in developing and evaluating computational methods for complex real-world and scientific problems. My broader interests include intelligent systems, language and cognition, and the application of machine learning to interdisciplinary research.
+I am currently interested in research at the intersection of **computational cognitive science, computational neuroscience, computational psychiatry, and NLP/ML**. My fMRI-related GitHub project is at the research-protocol stage; empirical neuroimaging analyses have not yet been conducted.
 
 ## Research interests
 
 - **Machine Learning & Deep Learning**
 - **Natural Language Processing, Large Language Models & Generative AI**
 - **Information Retrieval & Knowledge-Enhanced NLP**
+- **Computational Cognitive Science & Computational Psychiatry**
+- **Computational Neuroscience and Language–Brain Relationships**
 - **Computational Modeling of Language, Cognition & Mental Health**
 
 ## Research highlights

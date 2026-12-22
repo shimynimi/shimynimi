@@ -37,11 +37,10 @@ Exploratory work on LLM-assisted longitudinal linguistic analysis and privacy-aw
 ## Technical skills
 
 - **Programming:** Python, SQL, Java, C++, MATLAB
-- **Machine Learning & Deep Learning:** PyTorch, TensorFlow, Keras, Scikit-learn
-- **NLP & LLMs:** Hugging Face Transformers, BERT/ParsBERT, BART, GPT, FastText, embeddings, RAG/QA
-- **Data Analysis:** Pandas, NumPy, Matplotlib, Seaborn, Power BI, Jupyter Notebook
-- **Tools:** Git, GitHub, Flask, Tableau
-
+- **Machine Learning:** Scikit-learn, PyTorch, TensorFlow, Keras
+- **NLP & Language Models:** Hugging Face Transformers, BERT/ParsBERT, BART, GPT, FastText, embeddings, RAG
+- **Data Analysis & Visualization:** Pandas, NumPy, Matplotlib, Seaborn, Power BI, Tableau
+- **Development & Research Tools:** Git, GitHub, Flask, Jupyter Notebook
 ## Education
 
 **M.Sc. in Computer Engineering — Algorithms & Computation**  
